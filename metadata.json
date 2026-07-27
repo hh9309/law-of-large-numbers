@@ -1,0 +1,8 @@
+{
+  "name": "大数定律与收敛直觉智能实验室",
+  "description": "交互式大数定律与概率收敛可视化实验室：探索切比雪夫/辛钦大数定律、动态采样轨迹、轮盘赌场与赌徒谬误、柯西分布失效边界、Python 蒙特卡洛验证及 AI 样本量评估与智算洞察。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
